@@ -122,3 +122,7 @@ section {
 ::-webkit-scrollbar {
     display: none;
 }
+
+footer {
+    padding-bottom: 10px;
+}

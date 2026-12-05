@@ -21,35 +21,34 @@ p {
 }
 
 .cajaprincipal {
-    background: linear-gradient(to bottom, #cce5fa7c, #5a92b485);
     width: 1000px;
-    border: 2px solid white;
     margin-bottom: 30px;
+    background: linear-gradient(to bottom, #375c7a9d, #245a7b);
     box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.678);
 }
 
 .btnRegreso {
     height: 50px;
-    border-radius: 30px 30px 0px 0px;
+    border-radius: 0px 30px 0px 0px;
     position: relative;
     z-index: 2;
     font-size: 23px;
     background: linear-gradient(to bottom, #cce5fa, #5a92b4);
     cursor: pointer;
     color: white;
-    right: 2px;
     width: 145px;
     display: flex;
     justify-content: center;
     align-items: center;
     text-shadow: 0px 2px 0px #02063a;
-    border: 3px solid white;
+    border: 2px solid white;
+    border-bottom: transparent;
 }
 
 header {
     padding-top: 20px;
-    border-top: 2px solid white;
-    border-bottom: 2px solid white;
+    background: linear-gradient(to bottom, #cce5fad6, #5a92b4d6);
+    border: 2px solid white;
     padding-bottom: 20px;
 }
 
@@ -64,12 +63,13 @@ main section {
 }
 
 .parrafo1 {
-    border-bottom: 2px solid white;
+    border: 2px solid white;
+    flex-wrap: wrap;
+    background: linear-gradient(to bottom, #cce5fad6, #5a92b4d6);
 }
 
 .catalogoJuegos {
     display: flex;
-    flex-wrap: wrap;
     margin: 15px;
     align-items: stretch;
     justify-content: center;
