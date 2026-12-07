@@ -9,6 +9,14 @@ html, body {
     margin: 0;
 }
 
+@font-face {
+    font-family: 'MiComicSans';
+    src: url('../fonts/ComicSans.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
 body {
     background-image: url('../img/background.gif');
     background-size: cover;
@@ -55,21 +63,16 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-}
 
-.CajaRegreso:active{
-    box-shadow: inset 0px 5px 10px #03218570;
-    font-size: 23px;
-}
-
-.CajaRegreso a {
     text-decoration: none;
     font-size: 23px;
     color: white;
     text-shadow: 0px 2px 0px #883912;
+    transition: 0.05s;
 }
 
-.CajaRegreso a:active {
+.CajaRegreso:active{
+    box-shadow: inset 0px 5px 10px #03218570;
     font-size: 21px;
 }
 
@@ -86,7 +89,7 @@ body {
 }
 
 .CajaMain {
-    padding-top: 10px;
+
     display: flex;
     gap: 10px;
     align-items: center;
@@ -96,4 +99,35 @@ body {
     border: 3px solid #f7e891 ;
     background: linear-gradient(to bottom, #f7e891,#d0db3b );
     border-radius: 0px 30px 30px 30px;
+}
+
+p {
+    font-size: 17px;
+}
+
+section {
+    margin: 20px;
+}
+
+section h1 {
+    text-align: center;
+    padding-bottom: 15px;
+}
+
+section article {
+    border-radius: 15px;
+    background-color: #a1532c;
+    box-shadow: inset 0px 0px 10px rgb(95, 0, 0);
+    padding:20px;
+    margin-bottom: 10px;
+}
+
+.cajadeInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.cajadeInfo hr {
+    border: 2px solid black;
 }
