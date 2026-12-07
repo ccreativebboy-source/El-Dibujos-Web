@@ -126,3 +126,22 @@ section {
 footer {
     padding-bottom: 10px;
 }
+
+.cajaChibi img {
+    width: 250px;
+    position: absolute;
+    z-index: 3;
+    filter: drop-shadow(5px 5px 0px rgba(38, 1, 107, 0.418));
+}
+
+.imgMicu {
+    transform: translate(1100px, 200px);
+}
+
+.imgMimi {
+    transform: translate(-300px, 500px);
+}
+
+.imgDibujos {
+    transform: translate(1085px, 800px);
+}

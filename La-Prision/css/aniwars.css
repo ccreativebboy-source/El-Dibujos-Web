@@ -86,4 +86,6 @@ footer {
     text-decoration: none;
     background-color: rgb(19, 118, 118);
     padding: 15px;
+    border-radius: 10px;
+    transform: scale(1.2);
 }

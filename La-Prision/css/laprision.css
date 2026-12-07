@@ -173,3 +173,26 @@ main section {
     background-color: #cee9ff;
     padding: 20px;
 }
+
+.cajaChibi img {
+    width: 250px;
+    position: absolute;
+    z-index: 3;
+    filter: drop-shadow(5px 5px 0px rgba(38, 1, 107, 0.418));
+}
+
+.imgDibujos {
+    transform: translate(1100px, 125px);
+}
+
+.imgGera {
+    transform: translate(-300px, 500px);
+}
+
+.imgPansei {
+    transform: translate(1085px, 800px);
+}
+
+.imgRoger {
+    transform: translate(-325px, 1200px);
+}
