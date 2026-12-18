@@ -56,29 +56,22 @@ body {
     align-items: center;
     flex: 0 0 auto;
     width: 145px;
+    text-decoration: none;
     height: 50px;
     border: 3px solid transparent;
     border-radius: 25px 10px 0 0;
     background:
         linear-gradient(to bottom, #cce5fa, #5a92b4) padding-box,
         linear-gradient(to bottom, #f0f8ff 0%, #cce5fa 50%, rgb(26, 91, 145) 100%) border-box;
-    text-shadow: 0 2px 0 #02063a;
-}
-
-.CajaRegreso:active {
-    box-shadow: inset 0 5px 10px #03218570;
-}
-
-.CajaRegreso a {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
-    height: 100%;
     text-decoration: none;
     font-size: clamp(1.05rem, 2vw, 1.4375rem);
     color: #fff;
     text-shadow: 0 2px 0 #121488;
+}
+
+.CajaRegreso:active {
+    box-shadow: inset 0 5px 10px #03218570;
+    font-size: clamp(1.00rem, 2vw, 1.4375rem);
 }
 
 .Decoracion1 {
@@ -131,7 +124,7 @@ body {
 
 .CajaEnlaces h1 {
     margin-bottom: 7px;
-    font-size: clamp(1.1rem, 2.5vw, 1.375rem);
+    font-size: clamp(1rem, 3.2vw, 1.875rem);
     text-align: center;
     color: #1e1b4b;
 }
@@ -157,7 +150,7 @@ body {
     width: 100%;
     padding: 12px 15px;
     text-decoration: none;
-    font-size: clamp(1rem, 3.2vw, 1.875rem);
+    font-size: 27px;
     text-shadow: 0 2px 0 #311288;
     color: rgb(224, 244, 255);
     overflow-wrap: anywhere;
@@ -186,6 +179,7 @@ body {
     display: block;
     width: clamp(120px, 20vw, 200px);
     height: auto;
+    margin-left: 70px;
 }
 
 /* Responsive */
@@ -201,8 +195,9 @@ body {
         gap: 14px;
     }
 
-    .CajaImg {
+    .CajaImg img {
         align-items: center;
+        margin-left: 0px;
     }
 }
 
