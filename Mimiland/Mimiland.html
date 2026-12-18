@@ -1,63 +1,126 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MimiLand | El Dibujos Web</title>
     <link rel="stylesheet" href="css/mimiland.css">
-    <script src="../src/js/script.js"></script>
 </head>
 <body>
-    <div class="cajaChibi">
-        <img class="imgMicu" src="src/chibi1.png" alt="chibi">
-        <img class="imgMimi" src="src/chibi2.png" alt="chibi">
-        <img class="imgDibujos" src="src/chibi3.png" alt="chibi">
+    <div class="cajaChibi" aria-hidden="true">
+        <img class="chibi imgMicu" src="src/chibi1.png" alt="" loading="lazy">
+        <img class="chibi imgMimi" src="src/chibi2.png" alt="" loading="lazy">
+        <img class="chibi imgDibujos" src="src/chibi3.png" alt="" loading="lazy">
     </div>
 
     <div class="cajaPrincipal">
-        <button type="button" data-url="../index.html" class="btnRegreso">Regresar</button>
+        <a href="../index.html" class="btnRegreso">Regresar</a>
+
         <div class="contenedorMimiland">
             <header>
-                <h1>Bienvenido a Mimiland!</h1>
+                <h1>¡Bienvenido a Mimiland!</h1>
             </header>
-            <nav class="cajaNav">
-                <h1>ve nuestra serie:</h1>
+
+            <nav class="cajaNav" aria-label="Navegación de serie">
+                <h2>Ve nuestra serie:</h2>
                 <div class="seccionTemporada">
-                    <a href="https://www.youtube.com/playlist?list=PLVkA620SAVo0">T1</a>
+                    <a href="https://www.youtube.com/playlist?list=PLVkA620SAVo0" target="_blank" rel="noopener noreferrer">T1</a>
                 </div>
             </nav>
+
             <hr>
+
             <main>
                 <section>
-                  <h1>Que es Mimiland?</h1>
-                  <p>info</p>  
+                    <h2>¿Qué es Mimiland?</h2>
+                    <p>info</p>
                 </section>
 
-                <section>
-                  <h1>Conoce al Equipo!</h1>
-                    <article>
-                        <h2>Mimi</h2>
-                        <p>ola soy mimi</p>
-                    </article>
+                <section class="seccionEquipo" aria-label="Conoce al equipo">
+                    <h2>¡Conoce al Equipo!</h2>
 
-                    <article>
-                        <h2>Dibujos</h2>
-                        <p>ola soy Dibujo</p>
-                    </article>
-                    
-                    <article>
-                        <h2>Micu</h2>
-                        <p>ola soy Micu</p>
-                    </article>
+                    <div class="carruselEquipo">
+                        <button type="button" class="btnCarrusel btnPrev" aria-label="Integrante anterior">&lt;</button>
+
+                        <div class="ventanaEquipo">
+                            <div class="pistaEquipo">
+                                <!-- Mimi -->
+                                <article class="fichaIntegrante">
+                                    <div class="columnaInfo">
+                                        <h3>Mimi</h3>
+                                        <p>ola soy mimi</p>
+                                    </div>
+
+                                    <div class="columnaVisual">
+                                        <img src="src/chibi2.png" alt="Mimi" class="avatarIntegrante">
+                                        <ul class="paletaPersonaje" aria-label="Paleta de colores de Mimi">
+                                            <li class="muestraColor" data-color="#faccf9" style="background-color: #213152;" title="Copiar #213152"></li>
+                                            <li class="muestraColor" data-color="#a24bc5" style="background-color: #4468B2;" title="Copiar #4468B2"></li>
+                                            <li class="muestraColor" data-color="#290964" style="background-color: #B0990D;" title="Copiar #B0990D"></li>
+                                            <li class="muestraColor" data-color="#ffffff" style="background-color: #BA6E56;" title="Copiar #BA6E56"></li>
+                                            <li class="muestraColor" data-color="#ffffff" style="background-color: #F59C70;" title="Copiar #F59C70"></li>
+                                            <li class="muestraColor" data-color="#ffffff" style="background-color: #B7467E;" title="Copiar #B7467E"></li>
+                                            <li class="muestraColor" data-color="#ffffff" style="background-color: #8A3761;" title="Copiar #8A3761"></li>
+                                            <li class="muestraColor" data-color="#ffffff" style="background-color: #6B5957;" title="Copiar #6B5957"></li>
+                                            <li class="muestraColor" data-color="#ffffff" style="background-color: #351E3A;" title="Copiar #351E3A"></li>
+                                        </ul>
+                                    </div>
+                                </article>
+
+                                <!-- Dibujos -->
+                                <article class="fichaIntegrante">
+                                    <div class="columnaInfo">
+                                        <h3>Dibujos</h3>
+                                        <p>ola soy Dibujo</p>
+                                    </div>
+
+                                    <div class="columnaVisual">
+                                        <img src="src/chibi3.png" alt="Dibujos" class="avatarIntegrante">
+                                        <ul class="paletaPersonaje" aria-label="Paleta de colores de Dibujos">
+                                            <li class="muestraColor" data-color="#ff9640" style="background-color: #B1979A;" title="Copiar #B1979A"></li>
+                                            <li class="muestraColor" data-color="#9b91f7" style="background-color: #D2C4C4;" title="Copiar #D2C4C4"></li>
+                                            <li class="muestraColor" data-color="#f7e891" style="background-color: #F7EEF1;" title="Copiar #F7EEF1"></li>
+                                            <li class="muestraColor" data-color="#1d0975" style="background-color: #9AAEAD;" title="Copiar #9AAEAD"></li>
+                                            <li class="muestraColor" data-color="#1d0975" style="background-color: #76938F;" title="Copiar #76938F"></li>
+                                        </ul>
+                                    </div>
+                                </article>
+
+                                <!-- Micu -->
+                                <article class="fichaIntegrante">
+                                    <div class="columnaInfo">
+                                        <h3>Micu</h3>
+                                        <p>ola soy Micu</p>
+                                    </div>
+
+                                    <div class="columnaVisual">
+                                        <img src="src/chibi1.png" alt="Micu" class="avatarIntegrante">
+                                        <ul class="paletaPersonaje" aria-label="Paleta de colores de Micu">
+                                            <li class="muestraColor" data-color="#7ee8fa" style="background-color: #7ee8fa;" title="Copiar #7ee8fa"></li>
+                                            <li class="muestraColor" data-color="#5e60ce" style="background-color: #5e60ce;" title="Copiar #5e60ce"></li>
+                                            <li class="muestraColor" data-color="#f9c74f" style="background-color: #f9c74f;" title="Copiar #f9c74f"></li>
+                                            <li class="muestraColor" data-color="#240046" style="background-color: #240046;" title="Copiar #240046"></li>
+                                        </ul>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+
+                        <button type="button" class="btnCarrusel btnNext" aria-label="Siguiente integrante">&gt;</button>
+                    </div>
                 </section>
             </main>
+
             <hr>
+
             <footer>
                 <section>
-                    <h1 style="text-align: center;">Redes de nuestros integrantes</h1>
+                    <h2>Redes de nuestros integrantes</h2>
                 </section>
             </footer>
         </div>
     </div>
+
+    <script src="js/script.js"></script>
 </body>
 </html>
