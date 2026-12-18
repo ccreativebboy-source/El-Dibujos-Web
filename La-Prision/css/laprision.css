@@ -219,6 +219,10 @@ main section {
 .imgPansei { top: 58%; right: 2%; }
 .imgRoger { bottom: 6%; left: 2%; }
 
+::-webkit-scrollbar {
+    display: none;
+}
+
 /* Responsive */
 @media (max-width: 1320px) {
     .cajaChibi {
