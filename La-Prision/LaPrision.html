@@ -4,40 +4,44 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>La Prision | El Dibujos Web</title>
-    <link rel="icon" href="src/logo2.png" type="icon">
+    <link rel="icon" href="src/logo2.png" type="image/png">
     <script src="../src/js/script.js" defer></script>
     <link rel="stylesheet" href="../src/css/style.css">
     <link rel="stylesheet" href="css/laprision.css">
 </head>
 <body>
-    <div class="cajaChibi">
-        <img class="imgDibujos" src="src/chibi3.png" alt="chibi">
-        <img class="imgGera" src="src/chibi4.png" alt="chibi">
-        <img class="imgPansei" src="src/chibi5.png" alt="chibi">
-        <img class="imgRoger" src="src/chibi6.png" alt="chibi">
+    <div class="cajaChibi" aria-hidden="true">
+        <img class="imgDibujos" src="src/chibi3.png" alt="" loading="lazy">
+        <img class="imgGera" src="src/chibi4.png" alt="" loading="lazy">
+        <img class="imgPansei" src="src/chibi5.png" alt="" loading="lazy">
+        <img class="imgRoger" src="src/chibi6.png" alt="" loading="lazy">
     </div>
 
     <div class="cajaprincipal">
-        <nav class="cajaNav">
+        <nav class="cajaNav" aria-label="Navegación superior">
             <button type="button" data-url="../index.html" class="btnRegreso">Inicio</button>
         </nav>
-        <header>
-            <marquee behavior="" direction="right"><img src="src/logo.png" alt="logo.png" width="400"></marquee>
+
+        <header class="headerPrision">
+            <marquee behavior="scroll" direction="right"><img src="src/logo.png" alt="La Prisión" width="400"></marquee>
         </header>
+
         <main>
             <section class="parrafo1">
-                <nav>
-                    <img src="src/BienvenidoaLaPrision.png" alt="bienvenida" width="550px">
-                </nav>
+                <div class="bannerSeccion">
+                    <img src="src/BienvenidoaLaPrision.png" alt="Bienvenida a La Prisión" width="550">
+                </div>
 
                 <article class="cajaInfo">
                     <p>Esta es la pagina de mi equipo con amigos "La Prision", este nacio a inicio del 2024 cuando junto a Roger y Gera trabajabamos como betaster en un juego de Pansei al lado de Ellimon llamado "Five Nights at La Casa House 1 y 2", en esos tiempos libres sin hacer nada empezamos a convivir entre los 4, hasta empezar a hacer Llamadas diciendo mmdas hasta que nos dio la idea de empezar a hacer streams juntos con el nombre que conocen, donde con la convivencia entre los 4 nos unimos hasta hacernos mas amigos y apoyarnos en los proyectos que tenemos.</p>
                 </article>
             </section>
+
             <section class="parrafo1">
-                <nav>
-                    <img src="src/NuestroJuegos.png" alt="bienvenida" width="450px">
-                </nav>
+                <div class="bannerSeccion">
+                    <img src="src/NuestroJuegos.png" alt="Nuestros juegos" width="450">
+                </div>
+
                 <div class="catalogoJuegos">
                     <article class="juego">
                         <a href="#"><img src="src/SlendyRoger.png" alt="SlendyRoger" width="200"></a>
@@ -45,7 +49,7 @@
                     </article>
 
                     <article class="juego">
-                        <a href="#"><img src="src/RogerBlanket.png" alt="RogerBlanketPanic" width="200"></a>
+                        <a href="#"><img src="src/RogerBlanket.png" alt="Roger Blanket Panic" width="200"></a>
                         <footer>Roger Blanket Panic</footer>
                     </article>
 
@@ -55,83 +59,83 @@
                     </article>
 
                     <article class="juego">
-                        <a href="https://gamejolt.com/games/FNALCHEllie-Mon/684365"><img src="src/fnach1.jpg" alt="Fanach" width="200"></a>
+                        <a href="https://gamejolt.com/games/FNALCHEllie-Mon/684365" target="_blank" rel="noopener noreferrer"><img src="src/fnach1.jpg" alt="Five Nights at La Casa House" width="200"></a>
                         <footer>Five Nights at La Casa House</footer>
                     </article>
                 </div>
             </section>
+
             <section class="parrafo1">
-                <nav class="titulo2">
+                <div class="titulo2">
                     <h1>Prision Live</h1>
-                </nav>
+                </div>
+
                 <div class="seccionTemporada">
-                    <a target="_blank" href="https://www.youtube.com/playlist?list=PLJe5aly69rUpgKt71-gOI1U1DRvWgX_D3">T1</a>
-                    <a target="_blank" href="https://www.youtube.com/playlist?list=PLJe5aly69rUqTwBFB1WxU_RZNj9AQnYmK">T2</a>
-                    <a target="_blank" href="https://www.youtube.com/playlist?list=PLLE3dyWah16k">T3</a>
-                    <a target="_blank" href="#">T4</a>
+                    <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/playlist?list=PLJe5aly69rUpgKt71-gOI1U1DRvWgX_D3">T1</a>
+                    <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/playlist?list=PLJe5aly69rUqTwBFB1WxU_RZNj9AQnYmK">T2</a>
+                    <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/playlist?list=PLLE3dyWah16k">T3</a>
+                    <a target="_blank" rel="noopener noreferrer" href="#">T4</a>
                 </div>
 
                 <article class="cajaInfo">
-                    <p>El Primer Proyecto como La Prision, los primeros capitulos su concepto era hablar con la gente con gameplay de fondo, mientras se comentaba sobre temas que pasaban en internet </p>
+                    <p>El Primer Proyecto como La Prision, los primeros capitulos su concepto era hablar con la gente con gameplay de fondo, mientras se comentaba sobre temas que pasaban en internet</p>
                 </article>
             </section>
+
             <section class="parrafo1">
-                <nav class="titulo2">
+                <div class="titulo2">
                     <h1>Serie Project</h1>
-                </nav>
+                </div>
 
                 <article class="cajaInfo">
                     <p>El Proyecto mas ambicioso que estamos trabajando,</p>
                 </article>
             </section>
         </main>
-        <footer class="parrafo1" style="display: flex; justify-content: center;">
-            <div class="ContenedorSelect">
-                  <button type="button" class="BotonStartR">
-                    <span class="selecText">El Dibujos</span>
-                  </button>
 
-                  <ul class="selectMenu">
+        <footer class="parrafo1 footerEquipo">
+            <div class="ContenedorSelect">
+                <button type="button" class="BotonStartR">
+                    <span class="selecText">El Dibujos</span>
+                </button>
+                <ul class="selectMenu">
                     <li data-value="1" data-url="#" class="optionSelect opt-1">Youtube</li>
                     <li data-value="2" data-url="#" class="optionSelect opt-1">Instagram</li>
                     <li data-value="3" data-url="#" class="optionSelect opt-1">X</li>
-                  </ul>
+                </ul>
             </div>
 
             <div class="ContenedorSelect">
-                  <button type="button" class="BotonMedium">
+                <button type="button" class="BotonMedium">
                     <span class="selecText">Pansei</span>
-                  </button>
-
-                  <ul class="selectMenu">
+                </button>
+                <ul class="selectMenu">
                     <li data-value="1" data-url="#" class="optionSelect opt-1">Youtube</li>
                     <li data-value="2" data-url="#" class="optionSelect opt-1">Tiktok</li>
                     <li data-value="3" data-url="#" class="optionSelect opt-1">Gamejolt</li>
-                    <li data-value="3" data-url="#" class="optionSelect opt-1">Itchio</li>
-                  </ul>
+                    <li data-value="4" data-url="#" class="optionSelect opt-1">Itchio</li>
+                </ul>
             </div>
 
             <div class="ContenedorSelect">
-                  <button type="button" class="BotonMedium">
+                <button type="button" class="BotonMedium">
                     <span class="selecText">Roger</span>
-                  </button>
-
-                  <ul class="selectMenu">
+                </button>
+                <ul class="selectMenu">
                     <li data-value="1" data-url="#" class="optionSelect opt-1">Youtube</li>
                     <li data-value="2" data-url="#" class="optionSelect opt-1">Instagram</li>
-                    <li data-value="2" data-url="#" class="optionSelect opt-1">X</li>
-                  </ul>
+                    <li data-value="3" data-url="#" class="optionSelect opt-1">X</li>
+                </ul>
             </div>
 
             <div class="ContenedorSelect">
-                  <button type="button" class="BotonStartL">
+                <button type="button" class="BotonStartL">
                     <span class="selecText">Gera</span>
-                  </button>
-
-                  <ul class="selectMenu">
+                </button>
+                <ul class="selectMenu">
                     <li data-value="1" data-url="#" class="optionSelect opt-1">Youtube</li>
                     <li data-value="2" data-url="https://www.behance.net/luisgemagaa2" class="optionSelect opt-1">Portafolio</li>
-                  </ul>
+                </ul>
             </div>
         </footer>
     </div>

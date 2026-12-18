@@ -1,130 +1,145 @@
-* {
-    margin: 0px;
-    padding: 0px;
-    font-family: cursive;
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'MiComicSans', sans-serif;
+}
+
+@font-face {
+    font-family: 'MiComicSans';
+    src: url("../../src/fonts/ComicSans.ttf") format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+html, body {
+    overflow-x: hidden;
 }
 
 body {
+    position: relative;
     display: flex;
     justify-content: center;
+    min-height: 100dvh;
+    background: url('../src/background.gif') center / cover no-repeat fixed;
     image-rendering: pixelated;
-    background-image: url('../src/background.gif');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-    margin: 0;
 }
 
 p {
-    font-size: 18px;
+    font-size: clamp(0.98rem, 1.3vw, 1.125rem);
+    line-height: 1.5;
 }
 
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Contenedor principal */
 .cajaprincipal {
-    width: 1000px;
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1000px;
+    min-width: 0;
     margin-bottom: 30px;
     background: linear-gradient(to bottom, #375c7a9d, #245a7b);
-    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.678);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.678);
 }
 
 .btnRegreso {
-    height: 50px;
-    border-radius: 0px 30px 0px 0px;
     position: relative;
     z-index: 2;
-    font-size: 23px;
-    background: linear-gradient(to bottom, #cce5fa, #5a92b4);
-    cursor: pointer;
-    color: white;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     width: 145px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-shadow: 0px 2px 0px #02063a;
-    border: 2px solid white;
-    border-bottom: transparent;
+    height: 50px;
+    border: 2px solid #fff;
+    border-bottom: none;
+    border-radius: 0 30px 0 0;
+    background: linear-gradient(to bottom, #cce5fa, #5a92b4);
+    color: #fff;
+    font-size: 23px;
+    text-shadow: 0 2px 0 #02063a;
+    cursor: pointer;
 }
 
-header {
-    padding-top: 20px;
+.headerPrision {
+    padding: 20px 0;
+    border: 2px solid #fff;
     background: linear-gradient(to bottom, #cce5fad6, #5a92b4d6);
-    border: 2px solid white;
-    padding-bottom: 20px;
-}
-
-marquee img {
-    display: flex;
-    align-items: center;
-    justify-content: center;
 }
 
 main section {
-    padding:15px;
+    padding: 15px;
 }
 
 .parrafo1 {
-    border: 2px solid white;
-    flex-wrap: wrap;
+    border: 2px solid #fff;
     background: linear-gradient(to bottom, #cce5fad6, #5a92b4d6);
 }
 
+.bannerSeccion {
+    display: flex;
+    justify-content: center;
+}
+
+/* Catálogo de juegos */
 .catalogoJuegos {
     display: flex;
-    margin: 15px;
-    align-items: stretch;
+    flex-wrap: wrap;
     justify-content: center;
-    gap: 10px;
+    align-items: stretch;
+    gap: 12px;
+    margin: 15px 0;
 }
 
 .juego {
     display: flex;
     flex-direction: column;
-    width: 206px;
+    flex: 1 1 200px;
+    max-width: 220px;
     min-width: 0;
-    box-sizing: border-box;
-    border: 3px solid #ffffff;
+    border: 3px solid #fff;
     border-radius: 5px;
-    text-align: center;
     overflow: hidden;
-    transition:0.1s;
-}
-
-.juego:hover {
-    transform: scale(1.2);
-    box-shadow: 0px 0px 5px #02063a;
-    cursor: pointer;
-    margin-left: 15px;
-    margin-right: 15px;
+    text-align: center;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
 .juego img {
     display: block;
-    width: 200px;
+    width: 100%;
+    height: auto;
+}
+
+.juego:hover {
+    transform: scale(1.06);
+    box-shadow: 0 0 8px #02063a;
+    cursor: pointer;
 }
 
 .juego:active {
-    transform: scale(1.1);
+    transform: scale(1.01);
 }
-
-.juego a:active {
-    filter:drop-shadow( 0px 0px 10px rgb(255, 255, 255));
-}
-
 
 .juego footer {
     flex: 1;
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 23px;
     padding: 10px;
     background: linear-gradient(to bottom, #cce5fa, #5a92b4);
+    font-size: clamp(1rem, 1.8vw, 1.35rem);
     overflow-wrap: break-word;
 }
 
+/* Temporadas */
 .titulo2 {
-    border-bottom: 2px solid white;
     padding-bottom: 15px;
+    border-bottom: 2px solid #fff;
 }
 
 .seccionTemporada {
@@ -166,33 +181,113 @@ main section {
     transition:0.1s;
 }
 
+/* Caja de texto */
 .cajaInfo {
+    width: 100%;
     margin-top: 20px;
-    width: 930px;
-    box-shadow: inset 0px 0px 10px #124874;
-    background-color: #cee9ff;
     padding: 20px;
+    background-color: #cee9ff;
+    box-shadow: inset 0 0 10px #124874;
+}
+
+/* Footer */
+.footerEquipo {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px;
+}
+
+/* Chibis decorativos */
+.cajaChibi {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
 }
 
 .cajaChibi img {
-    width: 250px;
     position: absolute;
-    z-index: 3;
-    filter: drop-shadow(5px 5px 0px rgba(38, 1, 107, 0.418));
+    width: clamp(140px, 18vw, 250px);
+    height: auto;
+    filter: drop-shadow(5px 5px 0 rgba(38, 1, 107, 0.418));
 }
 
-.imgDibujos {
-    transform: translate(1100px, 125px);
+.imgDibujos { top: 8%; right: 2%; }
+.imgGera { top: 32%; left: 2%; }
+.imgPansei { top: 58%; right: 2%; }
+.imgRoger { bottom: 6%; left: 2%; }
+
+/* Responsive */
+@media (max-width: 1320px) {
+    .cajaChibi {
+        display: none;
+    }
 }
 
-.imgGera {
-    transform: translate(-300px, 500px);
+@media (max-width: 650px) {
+    .seccionTemporada {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .seccionTemporada a {
+        flex: 1 1 calc(50% - 8px);
+        min-width: 0;
+        width: auto;
+        height: 44px;
+        font-size: 18px;
+        border-radius: 0 0 20px 20px;
+    }
+
+    .seccionTemporada a:hover {
+        flex-basis: 100%;
+        width: 100%;
+        background-image: url("../src/Aniwars.png");
+        background-size: cover;
+        background-position: center;
+    }
+
+    .seccionTemporada a:active {
+        height: 36px;
+    }
+
+    .cajaprincipal .catalogoJuegos {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+        margin: 10px 0;
+    }
+
+    .cajaprincipal .catalogoJuegos > .juego {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        transform: none;
+        box-shadow: none;
+    }
+
+    .cajaprincipal .catalogoJuegos > .juego > a,
+    .cajaprincipal .catalogoJuegos > .juego > a > img {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .cajaprincipal .catalogoJuegos > .juego > footer {
+        width: 100%;
+        padding: 6px;
+        font-size: 0.85rem;
+    }
 }
 
-.imgPansei {
-    transform: translate(1085px, 800px);
-}
-
-.imgRoger {
-    transform: translate(-325px, 1200px);
+@media (max-width: 380px) {
+    .seccionTemporada a {
+        flex-basis: 100%;
+        font-size: 16px;
+    }
 }

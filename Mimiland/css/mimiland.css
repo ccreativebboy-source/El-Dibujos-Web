@@ -2,8 +2,17 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
-    font-family: cursive, sans-serif;
+    font-family: 'MiComicSans', sans-serif;
 }
+
+@font-face {
+    font-family: 'MiComicSans';
+    src: url("../../src/fonts/ComicSans.ttf") format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
 
 html, body {
     overflow-x: hidden;
