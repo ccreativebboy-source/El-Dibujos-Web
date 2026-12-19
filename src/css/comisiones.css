@@ -19,6 +19,7 @@ body {
   font-family: 'MiComicSans', sans-serif;
   justify-content: center;
   padding: 21px;
+  image-rendering: pixelated;
 
   background-image: url("../img/background.gif");
   backdrop-filter: brightness(40%) contrast(125%);
