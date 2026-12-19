@@ -2,6 +2,7 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+    cursor: default;
 }
 
 @font-face {
@@ -34,14 +35,14 @@ body {
     border: 3px solid transparent;
     border-radius: 0px 5px 25px 5px;
     background:
-        linear-gradient(to bottom, #cce5fa, #5a92b4) padding-box,
-        linear-gradient(to bottom, #f0f8ff 0%, #cce5fa 50%, rgb(26, 91, 145) 100%) border-box;
+        linear-gradient(to bottom, #d69b76, #683927) padding-box,
+        linear-gradient(to bottom, #db9f7a 0%, #6F4C36 50%, #311505 100%) border-box;
     text-decoration: none;
     font-size: clamp(1.05rem, 2vw, 1.4375rem);
     color: #fff;
     text-shadow: 0 2px 0 #121488;
     box-shadow: 0 2px 10px #12148865;
-    margin-bottom: 10px;
+    cursor: pointer;
 }
 
 .hoja-comisiones {
@@ -54,7 +55,7 @@ body {
   padding: 25px 30px;
   border-radius: 10px;
   border: 5px solid #3f1d13;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.384);
   color: #111;
 }
 
@@ -95,8 +96,9 @@ body {
 .usuario {
   font-size: 1.1rem;
   font-weight: bold;
-  color: #333;
-  border-bottom: 2px solid #555;
+  color: #e6dbdb;
+  filter: drop-shadow(0px 2px 0px black);
+  border-bottom: 2px solid #db9f7a;
   padding: 0 10px 2px 5px;
 }
 
@@ -213,6 +215,7 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
+  filter: drop-shadow(-2px 2px 0px #0000008c);
 }
     .logo-bancoestado {
       font-size: 1.7rem;
@@ -229,22 +232,22 @@ body {
 
 .otros-pagos {
   font-size: 0.95rem;
-  color: #444;
-  margin: 0;
+  color: #e6dbdb;
 }
 
     /* Sección de contacto */
     .caja-contacto {
       margin-top: 25px;
       padding-top: 15px;
-      border-top: 2px dashed #b5b5b5;
+      border-top: 2px dashed #db9f7a;
       text-align: center;
     }
 
     .caja-contacto h3 {
       margin: 0 0 12px 0;
       font-size: 1.1rem;
-      color: #333;
+      color: #e6dbdb;
+      text-shadow: 0px 3px 0px #000000;
     }
 
     .botones-redes {
@@ -252,6 +255,7 @@ body {
       justify-content: center;
       gap: 12px;
       flex-wrap: wrap;
+      filter: drop-shadow(0px 0px 5px #0000006c);
     }
 
     .btn-red {
