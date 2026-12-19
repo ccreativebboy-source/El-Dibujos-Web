@@ -2,12 +2,11 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
-    font-family: 'MiComicSans', sans-serif;
 }
 
 @font-face {
     font-family: 'MiComicSans';
-    src: url("../src/fonts/ComicSans.ttf") format('truetype');
+    src: url("../fonts/ComicSans.ttf") format('truetype');
     font-weight: normal;
     font-style: normal;
     font-display: swap;
@@ -16,6 +15,7 @@
 body {
   background-color: #f4f4f4;
   display: flex;
+  font-family: 'MiComicSans', sans-serif;
   justify-content: center;
   padding: 20px;
 
@@ -64,12 +64,11 @@ body {
 .encabezado h1 {
   margin: 0;
   font-size: 2.5rem;
-  color: #fff;
-  text-shadow: 
-    -2px -2px 0 #000,  
-     2px -2px 0 #000,
-    -2px  2px 0 #000,
-     2px  2px 0 #000;
+  color: #ffffff; /* Color del relleno de la letra */
+  /* Grosor y color del borde */
+  -webkit-text-stroke: 7px #000000;
+  /* Clave para que el grosor vaya hacia afuera y no tape la letra */
+  paint-order: stroke fill;
   letter-spacing: 1px;
 }
 .usuario {
@@ -177,6 +176,7 @@ body {
 }
     .logo-bancoestado {
       font-size: 1.7rem;
+      font-family: 'Impact', sans-serif; 
       font-weight: 900;
       color: #ff6b00;
       letter-spacing: -0.5px;

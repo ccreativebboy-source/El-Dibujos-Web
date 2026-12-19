@@ -58,12 +58,12 @@ img {
     height: 50px;
     border: 2px solid #fff;
     border-bottom: none;
+    text-decoration: none;
     border-radius: 0 30px 0 0;
     background: linear-gradient(to bottom, #cce5fa, #5a92b4);
     color: #fff;
     font-size: 23px;
     text-shadow: 0 2px 0 #02063a;
-    cursor: pointer;
 }
 
 .headerPrision {
