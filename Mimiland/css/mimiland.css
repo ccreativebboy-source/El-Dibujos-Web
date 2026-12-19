@@ -25,6 +25,7 @@ body {
     font-size: clamp(1rem, 1.2vw, 1.25rem);
     background: url("../src/background.gif") center / cover no-repeat fixed;
     color: #fff;
+    image-rendering: pixelated;
     cursor: default;
 }
 
