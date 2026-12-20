@@ -83,7 +83,7 @@ main section {
 
 .bannerSeccion {
     display: flex;
-    justify-content: center;
+    justify-content: start;
 }
 
 /* Catálogo de juegos */
@@ -218,6 +218,206 @@ main section {
 .imgGera { top: 32%; left: 2%; }
 .imgPansei { top: 58%; right: 2%; }
 .imgRoger { bottom: 6%; left: 2%; }
+
+/* Carrusel de integrantes (estilo La Prisión) */
+.carruselEquipo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    min-width: 0;
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+.ventanaEquipo {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    border: 2px solid #fff;
+    background-color: #cee9ff;
+    box-shadow: inset 0 0 10px #124874;
+}
+
+.pistaEquipo {
+    display: flex;
+    transition: transform 0.35s ease;
+    will-change: transform;
+}
+
+.fichaIntegrante {
+    flex: 0 0 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    width: 100%;
+    min-width: 0;
+    min-height: 290px;
+    padding: 20px 24px;
+    text-align: center;
+}
+
+.columnaInfo {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    padding-top: 15px;
+    height:100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.columnaInfo h3 {
+    font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+}
+
+.columnaInfo p {
+    height:100%;
+}
+
+.cajaRedes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 4px;
+}
+
+.cajaRedes a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 12px;
+    border: 2px solid #fff;
+    border-radius: 10px;
+    background: linear-gradient(to bottom, #cce5fa, #5a92b4);
+    color: #fff;
+    font-size: 0.95rem;
+    text-decoration: none;
+    text-shadow: 0 2px 0 #02063a;
+}
+
+.cajaRedes a:hover {
+    filter: brightness(1.06);
+}
+
+.columnaVisual {
+    flex: 0 0 auto;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-right: clamp(8px, 6%, 64px);
+}
+
+.avatarIntegrante {
+    display: block;
+    width: clamp(120px, 20vw, 190px);
+    max-width: 100%;
+    height: auto;
+    image-rendering: pixelated;
+    filter: drop-shadow(0 4px 0 rgba(18, 72, 116, 0.55));
+}
+
+.paletaPersonaje {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    width: max-content;
+    max-width: calc(5 * 22px + 4 * 6px + 16px);
+    padding: 10px;
+    border: 2px solid #ffffff;
+    border-radius: 0px 0px 12px 12px;
+    background: linear-gradient(to bottom, #cce5fa, #5a92b4);
+    filter: drop-shadow(0px 5px 5px rgba(0, 0, 0, 0.445));
+    list-style: none;
+}
+
+.muestraColor {
+    position: relative;
+    flex-shrink: 0;
+    width: 22px;
+    height: 22px;
+    border: 2px solid #fff;
+    box-shadow: 0 2px 0 rgba(2, 6, 58, 0.55);
+    cursor: pointer;
+    transition:0.1s;
+}
+
+.muestraColor:hover {
+    transform: scale(1.18);
+}
+
+.muestraColor:active {
+    transform: scale(0.95);
+}
+
+.muestraColor.copiado::after {
+    content: "¡Copiado!";
+    position: absolute;
+    bottom: calc(100% + 6px);
+    left: 50%;
+    z-index: 10;
+    padding: 3px 7px;
+    border: 1px solid #fff;
+    border-radius: 6px;
+    background-color: #02063a;
+    color: #fff;
+    font-size: 11px;
+    font-weight: bold;
+    white-space: nowrap;
+    pointer-events: none;
+    transform: translateX(-50%);
+}
+
+.btnCarrusel {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border: 2px solid #fff;
+    background: linear-gradient(to bottom, #cce5fa, #5a92b4);
+    color: #fff;
+    font-size: 26px;
+    text-shadow: 0 2px 0 #02063a;
+    cursor: pointer;
+    transition:0.1s;
+}
+
+.btnCarrusel:hover {
+    transform: scale(1.08);
+    filter: brightness(1.06);
+}
+
+.btnCarrusel:active {
+    transform: scale(0.94);
+}
+
+@media (max-width: 650px) {
+    .btnCarrusel {
+        width: 36px;
+        height: 36px;
+        font-size: 20px;
+    }
+
+    .fichaIntegrante {
+        flex-direction: column-reverse;
+        justify-content: center;
+        gap: 12px;
+        min-height: auto;
+        padding: 14px;
+    }
+
+    .columnaVisual {
+        margin-right: 0;
+    }
+}
 
 ::-webkit-scrollbar {
     display: none;
