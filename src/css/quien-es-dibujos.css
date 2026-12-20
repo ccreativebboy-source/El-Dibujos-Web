@@ -18,7 +18,7 @@ html, body {
 }
 
 body {
-    background-image: url('../img/background.gif');
+    background-image: url('../img/background2.gif');
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
@@ -32,7 +32,7 @@ body {
     cursor: default;
 
     background-color: rgb(255, 255, 255); /* Debe ser semitransparente */
-    backdrop-filter: blur(0px) hue-rotate(35deg);
+    backdrop-filter: blur(0px) hue-rotate(35deg) saturate(50%)opacity(50%);
     -webkit-backdrop-filter: blur(0px) hue-rotate(230deg);
 }
 

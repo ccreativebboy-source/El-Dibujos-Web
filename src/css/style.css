@@ -23,6 +23,12 @@ body {
     justify-content: center;
     image-rendering: pixelated;
     cursor: default;
+
+    background-image: url('../img/background.gif');
+    backdrop-filter: brightness(100%) contrast(150%) saturate(100%)opacity(15%);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
 }
 
 p {
@@ -268,13 +274,6 @@ p {
 .footerPrincipal a{
     text-decoration: none;
     font-size: 20px;
-}
-
-body {
-    background-image: url('../img/background.gif');
-    background-size: cover;
-    background-position: center;
-    background-attachment: fixed;
 }
 
 ::-webkit-scrollbar {

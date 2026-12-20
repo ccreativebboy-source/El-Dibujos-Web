@@ -22,7 +22,9 @@ body {
     display: flex;
     justify-content: center;
     min-height: 100dvh;
-    background: url('../src/background.gif') center / cover no-repeat fixed;
+    background: url('../src/background2.gif') center / cover no-repeat fixed;
+    backdrop-filter: blur(0px) hue-rotate(210deg) brightness(170%) contrast(120%) saturate(250%) opacity(60%);
+
     image-rendering: pixelated;
 }
 

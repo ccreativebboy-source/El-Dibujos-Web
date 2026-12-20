@@ -23,8 +23,8 @@ body {
     justify-content: center;
     align-items: center;
     padding: clamp(12px, 3vw, 28px);
-    background: url("../img/background.gif") center / cover no-repeat fixed;
-    backdrop-filter: blur(0px) hue-rotate(230deg);
+    background: url('../img/background2.gif') center / cover no-repeat fixed;
+    backdrop-filter: blur(0px) hue-rotate(230deg) brightness(150%)opacity(70%);
     -webkit-backdrop-filter: blur(0px) hue-rotate(230deg);
     image-rendering: pixelated;
     cursor: default;

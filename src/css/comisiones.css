@@ -21,8 +21,8 @@ body {
   padding: 21px;
   image-rendering: pixelated;
 
-  background-image: url("../img/background.gif");
-  backdrop-filter: brightness(40%) contrast(125%);
+  background-image: url('../img/background2.gif');
+  backdrop-filter: brightness(40%) contrast(125%) saturate(45%)opacity(100%);
 }
 
 .CajaRegreso {
