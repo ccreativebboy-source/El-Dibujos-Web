@@ -52,7 +52,7 @@ p {
     border: 3px solid transparent;
     border-bottom: none;
     background: 
-        url('../img/Banner1\ -\ copia.png') padding-box,
+        url('../img/banner.webp') padding-box,
         linear-gradient(to bottom, #ffffff 0%, #eddede 50%, #ecc0c0 100%) border-box;
     width: 100%;
     text-align: center;
