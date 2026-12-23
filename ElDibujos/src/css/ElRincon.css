@@ -23,7 +23,7 @@ body {
     align-items: flex-start;
     min-height: 100dvh;
     padding: clamp(12px, 3vw, 40px) clamp(10px, 2.5vw, 24px);
-    background: url("../img/background.gif") center / cover no-repeat fixed;
+    background: url("../img/background.webp") center / cover no-repeat fixed;
     image-rendering: pixelated;
 }
 
@@ -72,10 +72,11 @@ body {
 
 main {
     width: 100%;
+    border: 2px solid #a36259;
     min-width: 0;
     padding: clamp(14px, 3vw, 30px);
     border-radius: 10px;
-    background: linear-gradient( to bottom, #faebd7, #ecc1bb);
+    background: linear-gradient( to bottom, #faebd7cb, #ecc1bbc7);
 }
 
 section {
