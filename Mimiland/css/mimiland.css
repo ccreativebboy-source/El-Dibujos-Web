@@ -270,7 +270,6 @@ footer {
     flex: 0 0 auto;
     min-width: 0;
     display: flex;
-    flex-direction: column;
     align-items: center;
     gap: 10px;
     margin-right: clamp(8px, 6%, 64px);
@@ -278,33 +277,41 @@ footer {
 
 .avatarIntegrante {
     display: block;
-    width: clamp(130px, 22vw, 200px);
-    max-width: 100%;
+    width: auto;
+    max-width: min(550px, 100%);
+    max-height: clamp(550px, 36vh, 320px);
     height: auto;
-    image-rendering: pixelated;
+    position: relative;
+    left: 20px;
+    object-fit: contain;
+    border-radius: 14px;
+    image-rendering: auto;
     filter: drop-shadow(0 4px 0 rgba(41, 9, 100, 0.55));
 }
 
 .paletaPersonaje {
     display: flex;
+    flex-direction: column;
     flex-wrap: wrap;
     justify-content: center;
     gap: 6px;
+    position: relative;
     width: max-content;
-    max-width: calc(5 * 22px + 4 * 6px + 16px); /* Hasta 5 por fila, luego baja ordenado */
+    max-width: calc(10 * 22px + 4 * 6px + 16px); /* Hasta 5 por fila, luego baja ordenado */
     padding: 6px 8px;
     border-radius: 12px;
-    background-color: rgba(41, 9, 100, 0.35);
+    left: 35px;
+    background-color: #bd98a8;
     list-style: none;
 }
 
 .muestraColor {
     position: relative;
     flex-shrink: 0;
-    width: 22px;
-    height: 22px;
-    border: 2px solid #fff;
-    border-radius: 6px;
+    width: 44px;
+    height: 44px;
+    border: 2px solid #040305;
+    border-radius: 100%;
     box-shadow: 0 2px 0 rgba(41, 9, 100, 0.6);
     cursor: pointer;
 }
@@ -405,7 +412,44 @@ footer {
     }
 
     .avatarIntegrante {
-        width: clamp(110px, 38vw, 160px);
+        max-width: 180px;
+        max-height: 240px;
+    }
+
+    .paletaPersonaje {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 6px;
+        width: max-content;
+        max-width: calc(5 * 22px + 4 * 6px + 16px); /* Hasta 5 por fila, luego baja ordenado */
+        padding: 6px 8px;
+        border-radius: 12px;
+        background-color: #bd98a8;
+        list-style: none;
+    }
+
+    .muestraColor {
+        position: relative;
+        flex-shrink: 0;
+        width: 22px;
+        height: 22px;
+        border: 1px solid #040305;
+        border-radius: 100%;
+        box-shadow: 0 2px 0 rgba(41, 9, 100, 0.6);
+        cursor: pointer;
+    }
+
+    .cajaRedes {
+        background-color: #ffd0fe;
+        width: auto;
+        display: flex;
+        gap: 0px;
+        font-size: 11px;
+        border-radius: 15px;
+        padding: 5px;
+        justify-content: space-evenly;
+        box-shadow: 0px 3px 0px #4a0d4f;
     }
 }
 
