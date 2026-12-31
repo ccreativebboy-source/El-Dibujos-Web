@@ -107,6 +107,8 @@ main section {
     border: 3px solid #fff;
     border-radius: 5px;
     overflow: hidden;
+    text-decoration: none;
+    color: #000000;
     text-align: center;
     transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
