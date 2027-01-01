@@ -17,14 +17,24 @@
       <h1>Comisiones</h1>
       <div class="usuario">@El_Dibujos_Sin_Originalidad</div>
     </div>
+    
+    <div class="cajaExtra">
+      <!-- Audios para el Botón 1 -->
+      <audio id="activar1" src="src/audio/cash-register-open-.mp3" preload="auto"></audio>
+      <audio id="revertir1" src="src/audio/cash-register-close.mp3" preload="auto"></audio>
+      <!-- Audios para el Botón 2 -->
+      <audio id="activar2" src="src/audio/cash-register-open-.mp3" preload="auto"></audio>
+      <audio id="revertir2" src="src/audio/cash-register-close.mp3" preload="auto"></audio>
+      <!-- Los 2 botones con sus atributos data- y id -->
+      <button id="btn-extra" class="boton-sonido" data-activar="activar1" data-revertir="revertir1">Personaje Extra</button>
+      <button id="btn-mascota" class="boton-sonido" data-activar="activar2" data-revertir="revertir2">Mascota (+3.000$)</button>
+    </div>
 
     <!-- 3 Columnas principales -->
     <div class="columnas-grid">
-      
       <!-- Busto -->
       <div class="tarjeta-categoria">
         <div class="marco-ejemplo">
-          <!-- Reemplaza esto con <img src="tu-dibujo-busto.jpg" alt="Busto"> -->
           <video class="placeholder-texto" autoplay loop muted>
             <source src="src/video/comisionBusco2.mp4" type="video/mp4">
           </video>
@@ -33,68 +43,65 @@
         <div class="fila-precio">
           <span>Lineart:</span>
           <span class="puntos"></span>
-          <span class="precio">0$</span>
+          <span class="precio" data-base="4000" data-extra="2800">4.000$</span>
         </div>
         <div class="fila-precio">
           <span>Flat color:</span>
           <span class="puntos"></span>
-          <span class="precio">0$</span>
+          <span class="precio" data-base="6000" data-extra="4200">6.000$</span>
         </div>
         <div class="fila-precio">
           <span>Full color:</span>
           <span class="puntos"></span>
-          <span class="precio">0$</span>
+          <span class="precio" data-base="9000" data-extra="6300">9.000$</span>
         </div>
       </div>
 
       <!-- Medio cuerpo -->
       <div class="tarjeta-categoria">
         <div class="marco-ejemplo">
-          <!-- Reemplaza esto con <img src="tu-dibujo-medio.jpg" alt="Medio cuerpo"> -->
           <span class="placeholder-texto">[Imagen Medio cuerpo]</span>
         </div>
         <h2>Medio cuerpo:</h2>
         <div class="fila-precio">
           <span>Lineart:</span>
           <span class="puntos"></span>
-          <span class="precio">0$</span>
+          <span class="precio" data-base="7000" data-extra="4900">7.000$</span>
         </div>
         <div class="fila-precio">
           <span>Flat color:</span>
           <span class="puntos"></span>
-          <span class="precio">0$</span>
+          <span class="precio" data-base="10000" data-extra="7000">10.000$</span>
         </div>
         <div class="fila-precio">
           <span>Full color:</span>
           <span class="puntos"></span>
-          <span class="precio">0$</span>
+          <span class="precio" data-base="14000" data-extra="9800">14.000$</span>
         </div>
       </div>
 
       <!-- Cuerpo completo -->
       <div class="tarjeta-categoria">
         <div class="marco-ejemplo">
-          <!-- Reemplaza esto con <img src="tu-dibujo-completo.jpg" alt="Cuerpo completo"> -->
           <span class="placeholder-texto">[Imagen Cuerpo completo]</span>
         </div>
         <h2>Cuerpo completo:</h2>
         <div class="fila-precio">
           <span>Lineart:</span>
           <span class="puntos"></span>
-          <span class="precio">0$</span>
+          <span class="precio" data-base="10000" data-extra="7000">10.000$</span>
         </div>
         <div class="fila-precio">
           <span>Flat color:</span>
           <span class="puntos"></span>
-          <span class="precio">0$</span>
+          <span class="precio" data-base="14000" data-extra="9800">14.000$</span>
         </div>
         <div class="fila-precio">
           <span>Full color:</span>
           <span class="puntos"></span>
-          <span class="precio">0$</span>
+          <span class="precio" data-base="20000" data-extra="14000">20.000$</span>
         </div>
       </div>
-
     </div>
 
     <!-- Reglas y Métodos de pago -->
@@ -107,7 +114,6 @@
             <li>Mecha</li>
             <li>NSFW</li>
             <li>Gore</li>
-            <li>Furry</li>
             <li>Fondos</li>
             <li>Realismo</li>
           </ul>
@@ -120,6 +126,7 @@
             <li>Fanart</li>
             <li>Parejas</li>
             <li>Chibi</li>
+            <li>Furry</li>
             <li>Mascotas</li>
             <li>Kemonomimi</li>
           </ul>
@@ -127,28 +134,29 @@
       </div>
 
       <div class="caja-pago">
-        <img src="src/img/que-es-global66-que-ofrece_foro.png" width="220" alt="">
-        <!-- Logo oficial de BancoEstado en SVG -->
-        <svg xmlns="http://w3.org" viewBox="0 0 380 75" style="width: 100%; height: auto; margin-bottom: 5px;">
-          <!-- Ícono del edificio -->
-          <g transform="translate(45, 5)">
-            <!-- Fondo rojo -->
-            <rect x="0" y="0" width="60" height="54" fill="#d50032"/>
-            <!-- Franja azul inferior -->
-            <rect x="0" y="54" width="60" height="11" fill="#005596"/>
-            <!-- Edificio lado derecho (Naranjo) -->
-            <polygon points="33,6 54,18 54,54 33,54" fill="#f36f21"/>
-            <!-- Edificio lado izquierdo (Blanco con 3 ventanas) -->
-            <polygon points="33,6 19,17 19,25 7,30 7,35 19,30 19,36 7,41 7,46 19,41 19,47 7,52 7,54 33,54" fill="#ffffff"/>
-            <!-- Ventanas naranjas -->
-            <polygon points="22,24 29,21 29,27 22,30" fill="#f36f21"/>
-            <polygon points="22,35 29,32 29,38 22,41" fill="#f36f21"/>
-          </g>
-          <!-- Texto BancoEstado -->
-          <text x="116" y="48" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="37" font-weight="700" letter-spacing="-0.8">
-            <tspan fill="#005596">Banco</tspan><tspan fill="#f36f21">Estado</tspan>
-          </text>
-        </svg>
+        <p class="otros-pagos">Solamente:</p>
+          <img src="src/img/que-es-global66-que-ofrece_foro.png" width="220" alt="global66">
+          <!-- Logo oficial de BancoEstado en SVG -->
+          <svg xmlns="http://w3.org" viewBox="0 0 380 75" style="width: 100%; height: auto; margin-bottom: 5px;">
+            <!-- Ícono del edificio -->
+            <g transform="translate(45, 5)">
+              <!-- Fondo rojo -->
+              <rect x="0" y="0" width="60" height="54" fill="#d50032"/>
+              <!-- Franja azul inferior -->
+              <rect x="0" y="54" width="60" height="11" fill="#005596"/>
+              <!-- Edificio lado derecho (Naranjo) -->
+              <polygon points="33,6 54,18 54,54 33,54" fill="#f36f21"/>
+              <!-- Edificio lado izquierdo (Blanco con 3 ventanas) -->
+              <polygon points="33,6 19,17 19,25 7,30 7,35 19,30 19,36 7,41 7,46 19,41 19,47 7,52 7,54 33,54" fill="#ffffff"/>
+              <!-- Ventanas naranjas -->
+              <polygon points="22,24 29,21 29,27 22,30" fill="#f36f21"/>
+              <polygon points="22,35 29,32 29,38 22,41" fill="#f36f21"/>
+            </g>
+            <!-- Texto BancoEstado -->
+            <text x="116" y="48" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="37" font-weight="700" letter-spacing="-0.8">
+              <tspan fill="#005596">Banco</tspan><tspan fill="#f36f21">Estado</tspan>
+            </text>
+          </svg>
         <p class="otros-pagos">(CuentaRUT / Transferencia)</p>
     </div>
     </div>
